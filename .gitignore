@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+webhack_report*
+*.json
+.venv/

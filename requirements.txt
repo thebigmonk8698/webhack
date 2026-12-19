@@ -1,0 +1,4 @@
+aiohttp>=3.9
+aiohttp-socks>=0.8
+dnspython>=2.4
+playwright>=1.40
